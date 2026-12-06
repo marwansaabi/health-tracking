@@ -1,5 +1,8 @@
 # health-tracking
 
+**Live demo: [health-tracking-marwan.streamlit.app](https://health-tracking-marwan.streamlit.app)**
+(runs on synthetic data; it may take ~30 s to wake up)
+
 A personal data pipeline that joins a food diary, a weight log and a smartwatch export into one
 daily table, and the analysis built on it: real energy expenditure from intake and weight, and what
 drives sleep and recovery.
