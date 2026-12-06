@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Personal health data: never leaves this machine
+data/
+
+# Jupyter
+.ipynb_checkpoints/
+.DS_Store
+
+# Synthetic data, regenerated with `uv run health demo`
+demo/
+
+# Analyses of my own data: local only, never committed
+personal/
